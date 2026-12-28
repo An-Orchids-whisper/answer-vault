@@ -4,7 +4,9 @@ Every internship form asks the same twenty questions in slightly different
 words. This keeps the answers you have already written and hands back the ones
 that fit the question in front of you.
 
-Status: backend done and tested (17 tests). Frontend and deploy next.
+Deployed as a static Space: the vault lives in the browser and the same matching
+rules run client-side (frontend/src/lib/match.js). The FastAPI service in
+backend/ exists for scripted use and self-hosting.
 
 ## What it does
 
