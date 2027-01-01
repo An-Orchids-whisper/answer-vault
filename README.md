@@ -1,10 +1,14 @@
 # Application Answer Vault
 
+<p align="center"><a href="https://an-orchids-whisper.github.io/answer-vault/"><img src="docs/screenshot.png" alt="Answer Vault: a new question matched to the answer already written, with a score" width="900"></a></p>
+
+[![tests](https://github.com/An-Orchids-whisper/answer-vault/actions/workflows/tests.yml/badge.svg)](https://github.com/An-Orchids-whisper/answer-vault/actions/workflows/tests.yml)
+
 Every internship form asks the same twenty questions in slightly different
 words. This keeps the answers you have already written and hands back the ones
 that fit the question in front of you.
 
-Deployed as a static Space: the vault lives in the browser and the same matching
+Deployed as a static page on GitHub Pages: the vault lives in the browser and the same matching
 rules run client-side (frontend/src/lib/match.js). The FastAPI service in
 backend/ exists for scripted use and self-hosting.
 
